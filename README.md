@@ -12,13 +12,6 @@ Older apps written by hand before I started using AI tools:
 - [fourier-tools](https://github.com/Bradwave/fourier-tools) › signal and Fourier analysis apps
 - [motus](https://github.com/Bradwave/motus) › 1D and 2D kinematics, embodied
 
-### Academic & university work
-- Master's thesis (2022): [masterthesis](https://github.com/Bradwave/masterthesis) + [gabor](https://github.com/Bradwave/gabor) ›
-- Bachelor's thesis (2020): [thesis](https://github.com/Bradwave/thesis) + [report](https://github.com/Bradwave/report)
-- A dynagraph app made for the University of Turin (2026): [dynagraph](https://github.com/Bradwave/dynagraph)
-- Interactive dissertation on Turing patterns and morphogenesis (2021): [turingpattern](https://github.com/Bradwave/turingpattern)
-- Interactive exploration of music systems and tuning methods (2021): [MuseFraction](https://github.com/Bradwave/MuseFraction) 
-  
 ### Tools for school
 - [fancytests](https://github.com/Bradwave/fancytests) › LaTeX package for writing school exams
 - [obfusca](https://github.com/Bradwave/obfusca) › browser tool to redact student names from PDF exams
@@ -26,3 +19,10 @@ Older apps written by hand before I started using AI tools:
 ### Personal projects and experiments
 - [music-lab](https://github.com/Bradwave/music-lab) › pixel-art Web Audio instruments and grooveboxes
 - [stuff](https://github.com/Bradwave/stuff) › a box of random stuff
+
+### Academic & university work
+- Master's thesis (2022): [masterthesis](https://github.com/Bradwave/masterthesis) + [gabor](https://github.com/Bradwave/gabor)
+- Bachelor's thesis (2020): [thesis](https://github.com/Bradwave/thesis) + [report](https://github.com/Bradwave/report)
+- A dynagraph app made for the University of Turin (2026): [dynagraph](https://github.com/Bradwave/dynagraph)
+- Interactive dissertation on Turing patterns and morphogenesis (2021): [turingpattern](https://github.com/Bradwave/turingpattern)
+- Interactive exploration of music systems and tuning methods (2021): [MuseFraction](https://github.com/Bradwave/MuseFraction)
