@@ -1,7 +1,7 @@
 I like to build educational web apps about maths and physics. Full index at [bradwave.github.io](https://bradwave.github.io/).
 
 ### Active
-- [matephis](https://github.com/Bradwave/matephis) › high-school maths and physics notes, exercises, interactive plots and diagrams; it's what I use on a day to day basis when teaching (live at [matephis.com](https://matephis.com))
+- [matephis](https://github.com/Bradwave/matephis) › high-school maths and physics notes, exercises, interactive plots and diagrams; it's what I use day to day when teaching (live at [matephis.com](https://matephis.com))
 - [labs](https://github.com/Bradwave/labs) › interactive 2D and WebXR maths and physics labs (live at [labs.matephis.com](https://labs.matephis.com))
 
 ### Pre-AI standalone apps
