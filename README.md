@@ -2,7 +2,7 @@ Maths and physics teacher, University of Turin collaborator. Most of my current 
 
 ### Active
 - [matephis](https://github.com/Bradwave/matephis) — high-school maths and physics notes, exercises, and interactive SVG diagrams ([matephis.com](https://matephis.com))
-- [labs](https://github.com/Bradwave/labs) — 48 interactive 2D and WebXR maths and physics labs ([labs.matephis.com](https://labs.matephis.com))
+- [labs](https://github.com/Bradwave/labs) — 51 interactive 2D and WebXR maths and physics labs ([labs.matephis.com](https://labs.matephis.com))
 - [fancytests](https://github.com/Bradwave/fancytests) — LaTeX package for writing school exams (*verifiche*)
 - [obfusca](https://github.com/Bradwave/obfusca) — browser tool to redact student names from PDF exams
 - [inertia](https://github.com/Bradwave/inertia) — real-time kinematics simulation and plotter
